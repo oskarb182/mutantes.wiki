@@ -1,6 +1,20 @@
 # Diagrama de la solución
 
 ![](https://user-images.githubusercontent.com/17339121/111927319-51ee0d80-8a7e-11eb-9e93-49656a6e0662.png)
+<br/>
+# Componentes Utilizados AWS <br/>
+- API Gateway: Servicio de integración para exponer APIS.<br/>
+- AWS lambda: Servicio de computo para ejecución de funciones<br/>
+- AWS IAM: Servicio utilizado para el manejo de roles sobre las funciones Lambda<br/>
+- AWS SQS: Servicio administrado de colas para el manejo de mensajes.<br/>
+- AWS CloudWatch: Servicio utilizado para obtener los logs de las ejecuciones de las funciones. <br/>
+- AWS DynamoDB<br/>
+
+# Funciones Lambda <br/>
+
+- get-stadistics-function: Función que permite obtener las estadisticas de cantidad de Humanos y Mutantes.<br/>
+- post-adn-function: Función que permite persistir los ADN que han sido validados <br/>
+- validate-mutant-function: Funciòn que permite analizar ADN recibido y enviar solicitud de guardado de ADN. <br/>
 
 ## API de analisis de ADN<br/>
 **URL**: https://{API}.execute-api.us-east-1.amazonaws.com/dev/mutant <br/>
