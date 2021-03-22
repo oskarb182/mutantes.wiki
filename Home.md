@@ -16,6 +16,13 @@
 - post-adn-function: Función que permite persistir los ADN que han sido validados <br/>
 - validate-mutant-function: Funciòn que permite analizar ADN recibido y enviar solicitud de guardado de ADN. <br/>
 
+# Entorno de desarrollo <br/>
+- Eclipse 2019 + Plugin AWS<br/>
+- Java 1.8<br/>
+
+# Justificación <br/>
+Dato el requerimiento de cantidad de solicitudes por segundo (Entre 100 y 1millón de peticiones por segundo), la solución se baso en una arquitectura serverless sobre el provedor de nube AWS dadas las ventajas de una arquitectura serverless en cuanto al escalamiento automatico y los bajos costos. <br/>
+
 ## API de analisis de ADN<br/>
 **URL**: https://{API}.execute-api.us-east-1.amazonaws.com/dev/mutant <br/>
 **Method**: POST<br/>
