@@ -7,11 +7,19 @@ Request Sample: <br/>
 {	
 	"dna":[ "WTGCGA","CAGTGC","TTATGT","AGAAGG","CCCCTA","TCACTG"]
 }
-
+<br/>
+Response Sample: <br/>
+{
+    "result": {
+        "status": 200,
+        "message": "OK"
+    }
+}
+<br/>
 ## API de Consulta de estadisticas<br/>
 **URL**: https://{API}.execute-api.us-east-1.amazonaws.com/dev/stats<br/>
 **Method**: GET<br/>
-**Request**: NA<br/>
+**Request**: N/A<br/>
 **Response**:<br/>
 {
     "result": {
