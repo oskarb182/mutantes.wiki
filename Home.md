@@ -1,18 +1,18 @@
 
 
-## API de analisis de ADN
-**URL**: https://{API}.execute-api.us-east-1.amazonaws.com/dev/mutant
-**Method**: POST
-Request Sample: 
+## API de analisis de ADN<br/>
+**URL**: https://{API}.execute-api.us-east-1.amazonaws.com/dev/mutant <br/>
+**Method**: POST<br/>
+Request Sample: <br/>
 {	
 	"dna":[ "WTGCGA","CAGTGC","TTATGT","AGAAGG","CCCCTA","TCACTG"]
 }
 
-## API de Consulta de estadisticas
-**URL**: https://{API}.execute-api.us-east-1.amazonaws.com/dev/stats
-**Method**: GET
-**Request**: NA
-**Response**:
+## API de Consulta de estadisticas<br/>
+**URL**: https://{API}.execute-api.us-east-1.amazonaws.com/dev/stats<br/>
+**Method**: GET<br/>
+**Request**: NA<br/>
+**Response**:<br/>
 {
     "result": {
         "status": 200,
