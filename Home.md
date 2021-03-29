@@ -21,7 +21,7 @@
 - Java 1.8<br/>
 
 # Justificación <br/>
-Dato el requerimiento de cantidad de solicitudes por segundo (Entre 100 y 1millón de peticiones por segundo), la solución se baso en una arquitectura serverless sobre el provedor de nube AWS dadas las ventajas de una arquitectura serverless en cuanto al escalamiento automatico y los bajos costos. <br/>
+Dado el requerimiento de cantidad de solicitudes por segundo (Entre 100 y 1millón de peticiones por segundo), la solución se baso en una arquitectura serverless sobre el provedor de nube AWS dadas las ventajas de una arquitectura serverless en cuanto al escalamiento automatico y los bajos costos. <br/>
 
 ## API de analisis de ADN<br/>
 **URL**: https://{API}.execute-api.us-east-1.amazonaws.com/dev/mutant <br/>
